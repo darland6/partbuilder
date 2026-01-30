@@ -9,13 +9,47 @@ MCP server for generating 3D models from images using [SAM 3D Objects](https://g
 - **Dual Backend**: Switch between cloud GPU (RunPod) and self-hosted Linux
 - **Three.js Ready**: Automatic PLY to GLTF conversion for web rendering
 - **Flexible Output**: Get PLY (Gaussian Splat), GLTF, or both
+- **Claude Code Skills**: Guided workflows for interactive 3D generation
+
+## Claude Code Skills
+
+PartBuilder includes skills for guided 3D generation workflows:
+
+| Skill | Description |
+|-------|-------------|
+| `/generate-3d` | Full guided workflow: image input → analysis → generation → Three.js code |
+| `/partbuilder-status` | Check backend health and configuration |
+| `/switch-backend` | Switch between cloud_gpu and remote_linux backends |
+
+### Example: Generate 3D Model
+
+```
+> /generate-3d ./photo.png
+
+Step 1: Analyzing image...
+- Dimensions: 1024x768
+- Subject: A wooden chair with curved armrests
+
+Step 2: Backend Status
+- Type: cloud_gpu
+- Status: healthy
+
+Step 3: Generating 3D model...
+[Progress indicator]
+
+Step 4: Complete!
+- PLY: ./output/chair.ply
+- GLTF: ./output/chair.glb
+
+Three.js code provided for both formats.
+```
 
 ## Quickstart
 
 ### 1. Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/partbuilder.git
+git clone https://github.com/darland6/partbuilder.git
 cd partbuilder
 pip install -e .
 ```
