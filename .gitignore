@@ -59,6 +59,8 @@ Thumbs.db
 .coverage
 htmlcov/
 
-# Claude
-.claude/
+# Claude (exclude personal config, include skills)
+.claude/*
+!.claude/skills/
+!.claude/settings.json
 sam-3d-objects/

@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "generate-3d": {
+      "description": "Generate 3D model from image using SAM 3D Objects",
+      "path": ".claude/skills/generate-3d.md"
+    },
+    "partbuilder-status": {
+      "description": "Check PartBuilder backend status",
+      "path": ".claude/skills/partbuilder-status.md"
+    },
+    "switch-backend": {
+      "description": "Switch between cloud_gpu and remote_linux backends",
+      "path": ".claude/skills/switch-backend.md"
+    }
+  }
+}
